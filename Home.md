@@ -30,6 +30,11 @@ Example environment: Debian 13 (Trixie) backports kernel.
           ▼
     linux-7.1.3/
 ```
+# Download from vmlinux/source snapshot
+
+For example, When we need linux-image-7.2.9+deb13-amd64, Open with file roller and extract it for `.deb`.
+- https://snapshot.debian.org/binary/linux-image-7.2.9+deb13-amd64-dbg/
+- https://snapshot.debian.org/package/linux/7.2.9-1~bpo13+1/
 
 ## Setting up vmlinux
 
